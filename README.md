@@ -1,0 +1,2 @@
+# Why-FIFA-Hasn-t-Banned-Israel-Yet-A-Human-Rights-Perspective
+Football is globally revered as a unifying force, yet its governing body, FIFA, faces recurring criticism for political neutrality in the face of human rights violations. Israel, accused of systematic discrimination against Palestinian players and of violations impacting football infrastructure in occupied territories, has yet to face suspension. 
